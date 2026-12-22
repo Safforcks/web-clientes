@@ -16,7 +16,7 @@ export class App {
   private http = inject(HttpClient);
 
   //Atribuito privato para armazenar o endereço da API
-  private apiUrl = "https://api-clientes-o8x2.onrender.com/api/v1/clientes"
+  private apiUrl = "https:/api-clientes-o8x2.onrender.com/api/v1/clientes"
 
   //Função para armazenar os dados dos clientes obtidos
   clientes = signal<any[]>([]);
