@@ -16,7 +16,7 @@ export class App {
   private http = inject(HttpClient);
 
   //Atribuito privato para armazenar o endereço da API
-  private apiUrl = "http://localhost:8080/api/v1/clientes"
+  private apiUrl = "http:/web-clientes-hgnq.onrender.com/api/v1/clientes"
 
   //Função para armazenar os dados dos clientes obtidos
   clientes = signal<any[]>([]);
